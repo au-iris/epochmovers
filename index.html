@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>EpochMover | Moving Made Simple</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif; }
+    body { background:#fafafa; color:#111; }
+    header { background:#fff; padding:20px 40px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; position:sticky; top:0; z-index:10; }
+    header a { color:#111; margin-left:20px; text-decoration:none; font-weight:500; }
+    .hero { padding:80px 40px; display:flex; align-items:center; justify-content:space-between; gap:40px; }
+    .hero img { width:50%; border-radius:16px; object-fit:cover; }
+    .hero h1 { font-size:48px; font-weight:700; line-height:1.2; }
+    .hero p { margin-top:12px; font-size:18px; max-width:460px; color:#555; }
+    .cta-btn { display:inline-block; margin-top:30px; background:#111; color:#fff; padding:14px 28px; border-radius:8px; font-size:16px; text-decoration:none; }
+    .services { padding:60px 40px; background:#fff; }
+    .services h2 { text-align:center; font-size:36px; margin-bottom:40px; }
+    .service-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:30px; }
+    .service-card { background:#fafafa; padding:20px; border-radius:12px; border:1px solid #eee; transition:.2s; }
+    .service-card:hover { transform:translateY(-4px); }
+    .service-card img { width:100%; border-radius:10px; margin-bottom:14px; object-fit:cover; }
+    .testimonials { padding:60px 40px; }
+    .testimonials h2 { text-align:center; font-size:36px; margin-bottom:40px; }
+    .test-card { background:#fff; padding:20px; border-radius:12px; border:1px solid #eee; margin-bottom:20px; }
+    .footer { background:#111; color:white; padding:40px; text-align:center; margin-top:40px; }
+    @media(max-width:800px) { .hero { flex-direction:column; } .hero img { width:100%; } header { flex-direction:column; gap:10px; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div style="font-size:24px; font-weight:700;">EpochMover</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a href="#quote">Get a Quote</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Moving Made Simple.</h1>
+      <p>Your trusted partner for fast, safe, and affordable moving services. Local or long-distance — we make it easy.</p>
+      <a href="#quote" class="cta-btn">Get a Free Quote</a>
+    </div>
+    <img src="https://via.placeholder.com/800x500?text=Moving+Truck" alt="Moving truck loading boxes">
+  </section>
+
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">
+        <img src="https://via.placeholder.com/400x300?text=Local+Move" alt="Local moving service">
+        <h3>Local Moves</h3>
+        <p>Quick and stress-free moves within your city or neighborhood.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://via.placeholder.com/400x300?text=Long+Distance+Move" alt="Long distance moving service">
+        <h3>Long Distance</h3>
+        <p>Inter-state and long-distance relocations handled with care.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://via.placeholder.com/400x300?text=Commercial+Move" alt="Commercial moving service">
+        <h3>Commercial Moves</h3>
+        <p>Office and business relocations with minimal downtime.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://via.placeholder.com/400x300?text=Packing+Service" alt="Packing services">
+        <h3>Packing Services</h3>
+        <p>Full-service packing to keep your belongings safe and organized.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="test-card">
+      ⭐⭐⭐⭐⭐  
+      <p>"Super smooth move, great communication, and fast turnaround. Highly recommend EpochMover!"</p>
+    </div>
+    <div class="test-card">
+      ⭐⭐⭐⭐⭐  
+      <p>"Professional team, fair prices, my items arrived without a scratch. Great experience."</p>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <p>EpochMover © 2025</p>
+    <p>Email: contact@epochmover.com</p>
+    <p>Phone: (704) 665-9772</p>
+  </footer>
+
+</body>
+</html>
